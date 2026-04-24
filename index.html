@@ -1,1 +1,632 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><link rel="icon" href="/image/logo Ashish Kohad.png"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#000000"/><meta name="description" content="Web site created using create-react-app"/><link rel="apple-touch-icon" href="/logo192.png"/><link rel="manifest" href="/manifest.json"/><title>Ashish| Portfolio</title><script defer="defer" src="/static/js/main.a3beadd1.js"></script><link href="/static/css/main.845a09ea.css" rel="stylesheet"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashish Kohad — Full Stack Developer (React, Next.js, Node.js)</title>
+    <meta name="description" content="Full Stack Developer with 3 years of experience building production web applications with React, Next.js, Node.js, Prisma, and MySQL. Based in Maharashtra, India.">
+    <meta name="author" content="Ashish Kohad">
+    <meta name="theme-color" content="#09090b">
+    <link rel="canonical" href="https://ashishkohad27.github.io/">
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%236366f1'/%3E%3Ctext x='50' y='62' text-anchor='middle' font-family='Inter,sans-serif' font-size='52' font-weight='800' fill='white'%3EAK%3C/text%3E%3C/svg%3E">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ashishkohad27.github.io/">
+    <meta property="og:title" content="Ashish Kohad — Full Stack Developer">
+    <meta property="og:description" content="Full Stack Developer building production web systems with React, Next.js, Node.js, and Prisma.">
+    <meta property="og:image" content="https://ashishkohad27.github.io/og-image.png">
+    <meta property="og:locale" content="en_IN">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Ashish Kohad — Full Stack Developer">
+    <meta name="twitter:description" content="Full Stack Developer building production web systems with React, Next.js, Node.js, and Prisma.">
+    <meta name="twitter:image" content="https://ashishkohad27.github.io/og-image.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== NAV ===== -->
+    <nav class="nav" id="nav">
+        <div class="nav__inner">
+            <a href="#hero" class="nav__logo">ashish<span>kohad</span></a>
+            <div class="nav__menu" id="navMenu">
+                <a href="#about" class="nav__link">About</a>
+                <a href="#skills" class="nav__link">Skills</a>
+                <a href="#projects" class="nav__link">Projects</a>
+                <a href="#experience" class="nav__link">Experience</a>
+                <a href="#contact" class="nav__link nav__cta">Get in touch</a>
+            </div>
+            <button class="nav__toggle" id="navToggle" aria-label="Menu">
+                <span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <header class="hero" id="hero">
+        <div class="hero__glow"></div>
+        <div class="wrap hero__wrap">
+            <div class="hero__badge anim" data-d="0">
+                <span class="dot dot--pulse"></span>
+                Open to work
+            </div>
+            <h1 class="hero__title anim" data-d="1">
+                Full Stack Developer<br>
+                building production web systems<br>
+                with <span class="heading__em">React, Next.js &amp; Node.js</span>.
+            </h1>
+            <p class="hero__sub anim" data-d="2">
+                3 years of experience shipping real web applications — REST APIs,
+                authentication systems, component-based frontends, and commerce platforms.
+                Currently Full Stack Developer at Achieveee Design &amp; Development Pvt. Ltd.
+            </p>
+            <p class="hero__hiring anim" data-d="2">Open to Full Stack / Frontend roles at product-based companies.</p>
+            <div class="hero__actions anim" data-d="3">
+                <a href="#projects" class="btn btn--fill">
+                    View Projects
+                    <svg width="14" height="14" fill="none" viewBox="0 0 16 16"><path d="M3 8h10m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <a href="#contact" class="btn btn--ghost">Contact Me</a>
+                <a href="https://github.com/AshishKohad27" target="_blank" rel="noopener" class="btn btn--ghost" title="View GitHub profile"><i class="fab fa-github"></i> GitHub</a>
+                <a href="https://linkedin.com/in/ashish-kohad27" target="_blank" rel="noopener" class="btn btn--ghost" title="View LinkedIn profile"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+            </div>
+            <div class="hero__proof anim" data-d="4">
+                <div class="proof">
+                    <strong class="proof__num" data-count="3">0</strong><span class="proof__plus">+</span>
+                    <span class="proof__lbl">Years Experience</span>
+                </div>
+                <span class="proof__sep"></span>
+                <div class="proof">
+                    <strong class="proof__num" data-count="8">0</strong><span class="proof__plus">+</span>
+                    <span class="proof__lbl">Projects Shipped</span>
+                </div>
+                <span class="proof__sep"></span>
+                <div class="proof">
+                    <strong class="proof__num" data-count="60">0</strong><span class="proof__plus">+</span>
+                    <span class="proof__lbl">REST APIs Built</span>
+                </div>
+                <span class="proof__sep"></span>
+                <div class="proof">
+                    <strong class="proof__num" data-count="13">0</strong>
+                    <span class="proof__lbl">Feature Modules</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+        <div class="wrap">
+            <div class="label anim">About</div>
+            <div class="about">
+                <div class="about__text anim">
+                    <h2 class="heading">Full-stack engineer who cares about <span class="heading__em">how things actually get built</span>.</h2>
+                    <p>I build production web applications end-to-end — from Next.js and React frontends to Node.js and Express backends, on MySQL or MongoDB data layers.</p>
+                    <p>Most of my day-to-day work sits on the modern stack: Next.js App Router, Redux Toolkit, Prisma, and REST APIs with JWT-based auth. I've also shipped Laravel, WordPress, and Shopify projects when that's what a product needed.</p>
+                    <p>I pay close attention to how a codebase holds up over time — clear separation of concerns, reusable components, predictable state, and performance measured in real Lighthouse runs, not guesses.</p>
+                    <p class="about__cta-text">Currently Full Stack Developer at Achieveee Design &amp; Development. Looking to bring this to a product-based company where I can own features end-to-end.</p>
+                </div>
+                <div class="about__card anim" data-d="2">
+                    <div class="card card--profile">
+                        <div class="card__avatar"><i class="fas fa-terminal"></i></div>
+                        <h3 class="card__name">Ashish Kohad</h3>
+                        <span class="card__role">Full Stack Developer</span>
+                        <div class="card__divider"></div>
+                        <div class="card__row">
+                            <div class="card__stat"><strong>3+</strong><small>Years</small></div>
+                            <div class="card__stat"><strong>8+</strong><small>Projects</small></div>
+                            <div class="card__stat"><strong>60+</strong><small>APIs</small></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section section--dark" id="skills">
+        <div class="wrap">
+            <div class="label anim">Skills</div>
+            <h2 class="heading anim">Technologies I work with</h2>
+            <p class="subheading anim">The tools and technologies I use to build products.</p>
+
+            <div class="skills anim">
+                <div class="sk sk--wide">
+                    <div class="sk__icon sk__icon--blue"><i class="fas fa-code"></i></div>
+                    <h3>Frontend Engineering</h3>
+                    <p>Built responsive, reusable component-based UIs with performance optimization.</p>
+                    <div class="tags">
+                        <span class="tag--hl">HTML</span><span class="tag--hl">CSS</span><span class="tag--hl">JavaScript</span><span class="tag--hl">React</span><span class="tag--hl">Next.js</span>
+                    </div>
+                </div>
+                <div class="sk sk--tall">
+                    <div class="sk__icon sk__icon--green"><i class="fas fa-server"></i></div>
+                    <h3>Backend Development</h3>
+                    <p>REST APIs, authentication, and data-layer work across Node and PHP stacks.</p>
+                    <div class="tags">
+                        <span class="tag--hl">Node.js</span><span class="tag--hl">Express</span><span class="tag--hl">Laravel</span><span class="tag--hl">Prisma</span>
+                    </div>
+                    <div class="sk__checks">
+                        <div><i class="fas fa-check"></i> REST API design &amp; pagination</div>
+                        <div><i class="fas fa-check"></i> JWT auth + RBAC</div>
+                        <div><i class="fas fa-check"></i> Validation &amp; audit logging</div>
+                    </div>
+                </div>
+                <div class="sk">
+                    <div class="sk__icon sk__icon--amber"><i class="fas fa-database"></i></div>
+                    <h3>Database</h3>
+                    <p>CRUD operations and optimized queries for performance.</p>
+                    <div class="tags">
+                        <span class="tag--hl">MongoDB</span><span class="tag--hl">MySQL</span>
+                    </div>
+                </div>
+                <div class="sk">
+                    <div class="sk__icon sk__icon--pink"><i class="fas fa-store"></i></div>
+                    <h3>CMS & E-commerce</h3>
+                    <p>Production websites with custom features and admin workflows.</p>
+                    <div class="tags">
+                        <span class="tag--hl">WordPress</span><span class="tag--hl">WooCommerce</span><span class="tag--hl">Shopify</span>
+                    </div>
+                </div>
+                <div class="sk sk--wide">
+                    <div class="sk__icon sk__icon--cyan"><i class="fas fa-pen-ruler"></i></div>
+                    <h3>UI Engineering</h3>
+                    <p>Pixel-perfect design implementation, responsive layouts, cross-device compatibility.</p>
+                    <div class="tags">
+                        <span>Responsive Design</span><span>Cross-browser</span><span>Pixel-perfect</span>
+                    </div>
+                </div>
+                <div class="sk">
+                    <div class="sk__icon sk__icon--gray"><i class="fas fa-wrench"></i></div>
+                    <h3>Tools & Workflow</h3>
+                    <div class="tags">
+                        <span>Git</span><span>Postman</span><span>Chrome DevTools</span>
+                    </div>
+                </div>
+                <div class="sk sk--full">
+                    <div class="sk__icon sk__icon--violet"><i class="fas fa-lightbulb"></i></div>
+                    <h3>Core Concepts</h3>
+                    <div class="tags">
+                        <span class="tag--hl">API Design</span><span class="tag--hl">JWT Authentication</span><span class="tag--hl">Performance Optimization</span><span class="tag--hl">Component Architecture</span><span class="tag--hl">Basic System Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== HOW I BUILD ===== -->
+    <section class="section">
+        <div class="wrap">
+            <div class="label anim">Approach</div>
+            <h2 class="heading anim">How I build</h2>
+            <div class="approach anim">
+                <div class="approach__item">
+                    <div class="approach__num">01</div>
+                    <h3>Measure before optimising</h3>
+                    <p>Performance work starts with Lighthouse, DevTools, and Network tab — not guesses. Then: code splitting, lazy loading, image optimisation, and removing what isn't needed.</p>
+                </div>
+                <div class="approach__item">
+                    <div class="approach__num">02</div>
+                    <h3>Boring, well-separated architecture</h3>
+                    <p>REST APIs with clear controller–service separation, middleware for auth and validation, and ORMs (Prisma / Eloquent) over raw SQL. Easy to reason about beats clever.</p>
+                </div>
+                <div class="approach__item">
+                    <div class="approach__num">03</div>
+                    <h3>Components built once</h3>
+                    <p>Shared tables, dialogs, and form primitives with prop-driven variants. Role-based rendering baked into the library so feature work stays feature work.</p>
+                </div>
+                <div class="approach__item">
+                    <div class="approach__num">04</div>
+                    <h3>Ship, then look at it</h3>
+                    <p>Deploy early to a staging URL, verify on real devices, run Lighthouse on the real build. Fix what shows up before calling it done.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section" id="projects">
+        <div class="wrap">
+            <div class="label anim">Work</div>
+            <h2 class="heading anim">Featured projects</h2>
+
+            <!-- ★ HERO PROJECT — Jewellery Analytics -->
+            <div class="fp anim">
+                <div class="fp__header">
+                    <div class="fp__badge"><i class="fas fa-star"></i> Featured Project</div>
+                    <div class="fp__repos">
+                        <a href="https://github.com/AshishKohad27/Jewellery-Analytics---Backend" target="_blank" rel="noopener" class="fp__repo" title="View Backend repo">
+                            <i class="fab fa-github"></i>
+                            <span class="fp__repo-label">Backend</span>
+                            <span class="fp__repo-stack">Node · Prisma · MySQL</span>
+                        </a>
+                        <a href="https://github.com/AshishKohad27/Jewellery-Analytics---Frontend" target="_blank" rel="noopener" class="fp__repo" title="View Frontend repo">
+                            <i class="fab fa-github"></i>
+                            <span class="fp__repo-label">Frontend</span>
+                            <span class="fp__repo-stack">Next.js · TS · Redux</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="fp__top">
+                    <div class="fp__info">
+                        <h3 class="fp__title">Jewellery Analytics Platform</h3>
+                        <p class="fp__sub">Full Stack Business Intelligence System</p>
+                        <p class="fp__desc">Production-grade platform for jewellery businesses to manage inventory, sales, customers, and analytics in one unified system — with real-time insights and role-based access control.</p>
+                    </div>
+                    <div class="fp__mockup">
+                        <div class="fp__screen">
+                            <div class="fp__bar"><span></span><span></span><span></span></div>
+                            <div class="fp__canvas">
+                                <div class="fp__ui-row">
+                                    <div class="fp__ui-sidebar"></div>
+                                    <div class="fp__ui-main">
+                                        <div class="fp__ui-topbar"></div>
+                                        <div class="fp__ui-cards">
+                                            <div class="fp__ui-card"></div>
+                                            <div class="fp__ui-card"></div>
+                                            <div class="fp__ui-card"></div>
+                                            <div class="fp__ui-card"></div>
+                                        </div>
+                                        <div class="fp__ui-chart"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="fp__stats">
+                    <div class="fp__stat">
+                        <strong>60+</strong>
+                        <span>REST APIs</span>
+                    </div>
+                    <div class="fp__stat">
+                        <strong>13</strong>
+                        <span>Modules</span>
+                    </div>
+                    <div class="fp__stat">
+                        <strong>10+</strong>
+                        <span>State Domains</span>
+                    </div>
+                    <div class="fp__stat">
+                        <strong>JWT</strong>
+                        <span>+ RBAC Auth</span>
+                    </div>
+                </div>
+
+                <div class="fp__details fp__details--22">
+                    <div class="fp__detail">
+                        <h4><i class="fas fa-server"></i> Backend Architecture</h4>
+                        <ul class="fp__keys">
+                            <li><strong>Domain MVC</strong><em>14 modules · route / controller / service / schema</em></li>
+                            <li><strong>Response envelope</strong><em>consistent <code>{ flag, message, data }</code></em></li>
+                            <li><strong>Smart error mapper</strong><em>Prisma <code>P2002</code> → field-level messages</em></li>
+                            <li><strong>Reusable pagination</strong><em>whitelisted sort &amp; search, parallel count</em></li>
+                        </ul>
+                    </div>
+                    <div class="fp__detail">
+                        <h4><i class="fas fa-shield-halved"></i> Auth &amp; Security</h4>
+                        <ul class="fp__keys">
+                            <li><strong>argon2</strong><em>password hashing (over bcrypt)</em></li>
+                            <li><strong>Dual-secret JWT</strong><em>access + refresh, separate keys &amp; TTLs</em></li>
+                            <li><strong>Permission RBAC</strong><em><code>allowPermissions()</code> + junction table</em></li>
+                            <li><strong>Zod middleware</strong><em>validates body · params · query</em></li>
+                            <li><strong>Env guard</strong><em>throws on missing keys at boot</em></li>
+                        </ul>
+                    </div>
+                    <div class="fp__detail">
+                        <h4><i class="fas fa-desktop"></i> Frontend Engineering</h4>
+                        <ul class="fp__keys">
+                            <li><strong>Modern stack</strong><em>Next.js 16 · React 19 · TypeScript</em></li>
+                            <li><strong>State</strong><em>Redux Toolkit across 10+ domain slices</em></li>
+                            <li><strong>UI system</strong><em>shadcn/ui + Radix + Tailwind 4</em></li>
+                            <li><strong>Silent re-auth</strong><em>Axios interceptor on 401</em></li>
+                            <li><strong>Analytics UI</strong><em>Chart.js · sonner · next-themes</em></li>
+                        </ul>
+                    </div>
+                    <div class="fp__detail">
+                        <h4><i class="fas fa-database"></i> Data &amp; Delivery</h4>
+                        <ul class="fp__keys">
+                            <li><strong>MySQL + Prisma 6</strong><em>7 tracked migrations in the repo</em></li>
+                            <li><strong>Audit trail</strong><em><code>created_by</code> · <code>updated_by</code> columns</em></li>
+                            <li><strong>Safe deletes</strong><em><code>onDelete: SetNull</code> on role refs</em></li>
+                            <li><strong>Bulk endpoints</strong><em>e.g. <code>/jewellery-items/bulk-add</code></em></li>
+                            <li><strong>Postman tested</strong><em>every endpoint verified end-to-end</em></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="fp__footer">
+                    <div class="tags">
+                        <span class="tag--hl">Next.js 16</span><span class="tag--hl">React 19</span><span class="tag--hl">TypeScript</span><span class="tag--hl">Express 5</span><span class="tag--hl">Prisma 6</span><span class="tag--hl">MySQL</span><span>Redux Toolkit</span><span>Tailwind 4</span><span>shadcn/ui</span><span>Radix</span><span>Chart.js</span><span>Zod</span><span>argon2</span><span>JWT</span><span>RBAC</span><span>Postman</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Case Study -->
+            <div class="casestudy anim">
+                <div class="cs__header">
+                    <div class="cs__label"><i class="fas fa-microscope"></i> Case Study</div>
+                    <h3>Jewellery Analytics Platform — Engineering Deep Dive</h3>
+                </div>
+                <div class="cs__grid cs__grid--redesign">
+                    <div class="cs__block">
+                        <h4>Problem</h4>
+                        <p class="cs__oneline">Inventory, sales, and customer data lived across disconnected spreadsheets — no single source of truth, no live visibility.</p>
+                    </div>
+                    <div class="cs__block">
+                        <h4>Challenges</h4>
+                        <ul class="cs__chips">
+                            <li>Data relationships across 13 modules</li>
+                            <li>Role-based access for multiple user types</li>
+                            <li>Live analytics on large datasets</li>
+                        </ul>
+                    </div>
+                    <div class="cs__block cs__block--wide">
+                        <h4>Technical Decisions</h4>
+                        <ul class="fp__keys cs__decisions">
+                            <li><strong>Prisma + MySQL</strong><em>type-safe queries · 7 tracked migrations</em></li>
+                            <li><strong>argon2</strong><em>password hashing over bcrypt</em></li>
+                            <li><strong>Zod middleware</strong><em>validates body · params · query — schemas double as TS types</em></li>
+                            <li><strong>shadcn/ui + Radix</strong><em>accessibility-first primitives</em></li>
+                            <li><strong>Redux Toolkit</strong><em>cross-domain state; per-screen data stays local</em></li>
+                            <li><strong>Postman</strong><em>every endpoint verified end-to-end before shipping</em></li>
+                        </ul>
+                    </div>
+                    <div class="cs__block cs__block--wide">
+                        <h4>Outcome</h4>
+                        <div class="cs__results">
+                            <div class="cs__metric"><strong>60+</strong><small>REST APIs shipped</small></div>
+                            <div class="cs__metric"><strong>13</strong><small>Modules built</small></div>
+                            <div class="cs__metric"><strong>10+</strong><small>Redux state domains</small></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cs__schema">
+                    <div class="cs__schema-head">
+                        <h4><i class="fas fa-database"></i> Database Schema</h4>
+                        <span class="cs__schema-sub">MySQL · designed and modelled with Prisma</span>
+                    </div>
+                    <a href="Jewellery-Analytics--SQL.png" target="_blank" rel="noopener" class="cs__schema-frame" title="Open full-size schema">
+                        <img src="Jewellery-Analytics--SQL.png" alt="Jewellery Analytics — MySQL database schema showing 13 modules and their relationships" loading="lazy">
+                        <span class="cs__schema-zoom"><i class="fas fa-arrow-up-right-from-square"></i> View full size</span>
+                    </a>
+                </div>
+
+                <div class="cs__repos">
+                    <div class="cs__repos-head">
+                        <h4><i class="fab fa-github"></i> Source Code</h4>
+                        <span class="cs__schema-sub">Public repositories</span>
+                    </div>
+                    <div class="cs__repos-grid">
+                        <a href="https://github.com/AshishKohad27/Jewellery-Analytics---Backend" target="_blank" rel="noopener" class="cs__repo">
+                            <div class="cs__repo-icon"><i class="fas fa-server"></i></div>
+                            <div class="cs__repo-info">
+                                <strong>Jewellery-Analytics — Backend</strong>
+                                <small>Express 5 · Prisma 6 · MySQL · Zod · argon2 · JWT</small>
+                            </div>
+                            <i class="fas fa-arrow-up-right-from-square cs__repo-arrow"></i>
+                        </a>
+                        <a href="https://github.com/AshishKohad27/Jewellery-Analytics---Frontend" target="_blank" rel="noopener" class="cs__repo">
+                            <div class="cs__repo-icon"><i class="fas fa-desktop"></i></div>
+                            <div class="cs__repo-info">
+                                <strong>Jewellery-Analytics — Frontend</strong>
+                                <small>Next.js 16 · React 19 · TS · Redux Toolkit · shadcn/ui</small>
+                            </div>
+                            <i class="fas fa-arrow-up-right-from-square cs__repo-arrow"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section class="section section--dark" id="experience">
+        <div class="wrap">
+            <div class="label anim">Journey</div>
+            <h2 class="heading anim">Work experience</h2>
+
+            <div class="exp anim">
+                <div class="exp__dot"></div>
+                <div class="exp__line"></div>
+                <div class="exp__card card">
+                    <div class="exp__top">
+                        <div>
+                            <h3>Full Stack Developer</h3>
+                            <span class="exp__sub">Achieveee Design & Development Pvt. Ltd. &middot; Remote</span>
+                        </div>
+                        <span class="exp__date">May 2024 &mdash; Present &middot; 2 yrs</span>
+                    </div>
+                    <ul class="exp__list">
+                        <li>Ship end-to-end full-stack web systems across modern and commerce stacks — <strong>Next.js + Node.js / Express</strong>, <strong>Laravel</strong>, <strong>WordPress</strong>, and <strong>Shopify</strong> — matching architecture to each product's scale and constraints</li>
+                        <li>Designed and shipped <strong>60+ REST APIs</strong> with pagination, validation, and audit logging on a <strong>Prisma + MySQL</strong> data layer</li>
+                        <li>Implemented <strong>JWT authentication</strong> with refresh tokens and <strong>role-based access control</strong> for a production business-intelligence platform</li>
+                        <li>Architected <strong>Redux Toolkit</strong> state management across <strong>10+ domains</strong> and <strong>13 feature modules</strong> backed by a reusable component library</li>
+                        <li>Translated Figma designs into <strong>pixel-perfect, fully responsive</strong> UIs with seamless <strong>cross-browser and cross-device</strong> compatibility</li>
+                        <li>Hit <strong>95+ PageSpeed scores</strong> and sub-3s loads through code splitting, asset optimization, lazy loading, and efficient rendering</li>
+                        <li>Collaborated with designers, PMs, and clients to translate business requirements into clean, maintainable technical solutions</li>
+                    </ul>
+                    <div class="exp__highlights">
+                        <div class="exp__badge"><i class="fas fa-layer-group"></i> Multi-stack: Next.js · Laravel · Shopify</div>
+                        <div class="exp__badge"><i class="fas fa-server"></i> 60+ REST APIs shipped</div>
+                        <div class="exp__badge"><i class="fas fa-shield-halved"></i> JWT + RBAC auth</div>
+                        <div class="exp__badge"><i class="fas fa-bullseye"></i> Pixel-perfect · Responsive</div>
+                        <div class="exp__badge"><i class="fas fa-tachometer-alt"></i> 95+ PageSpeed</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="exp anim">
+                <div class="exp__dot"></div>
+                <div class="exp__card card">
+                    <div class="exp__top">
+                        <div>
+                            <h3>Frontend Web Developer</h3>
+                            <span class="exp__sub">Achieveee Design & Development Pvt. Ltd. &middot; Full-time &middot; Kalyan, Maharashtra</span>
+                        </div>
+                        <span class="exp__date">May 2023 &mdash; May 2024 &middot; 1 yr</span>
+                    </div>
+                    <ul class="exp__list">
+                        <li>Delivered 8+ client web projects using HTML, CSS, JavaScript, and React with an emphasis on reusable component structure</li>
+                        <li>Built responsive, pixel-perfect UIs with cross-browser compatibility across every device class</li>
+                        <li>Improved page load performance by 30–50% via asset optimization, script reduction, and efficient rendering</li>
+                        <li>Integrated dynamic functionality — authentication flows, form handling, and API-driven data rendering</li>
+                        <li>Delivered WordPress and WooCommerce platforms with custom themes hitting 95+ PageSpeed scores</li>
+                    </ul>
+                    <div class="exp__highlights">
+                        <div class="exp__badge"><i class="fas fa-bolt"></i> 30–50% page speed improvement</div>
+                        <div class="exp__badge"><i class="fas fa-check-circle"></i> 8+ client projects delivered</div>
+                        <div class="exp__badge"><i class="fas fa-tachometer-alt"></i> 95+ PageSpeed scores</div>
+                        <div class="exp__badge"><i class="fas fa-code"></i> 15+ reusable components</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== IMPACT ===== -->
+    <section class="impact-section">
+        <div class="wrap">
+            <div class="impact-banner anim">
+                <div class="ib">
+                    <span class="ib__num" data-count="8">0</span><span class="ib__suffix">+</span>
+                    <span class="ib__label">Projects<br>Shipped</span>
+                </div>
+                <div class="ib__sep"></div>
+                <div class="ib">
+                    <span class="ib__num" data-count="60">0</span><span class="ib__suffix">+</span>
+                    <span class="ib__label">REST APIs<br>Designed</span>
+                </div>
+                <div class="ib__sep"></div>
+                <div class="ib">
+                    <span class="ib__num" data-count="13">0</span>
+                    <span class="ib__label">Feature Modules<br>(BI Platform)</span>
+                </div>
+                <div class="ib__sep"></div>
+                <div class="ib">
+                    <span class="ib__num" data-count="3">0</span><span class="ib__suffix">+</span>
+                    <span class="ib__label">Years<br>Experience</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===== GITHUB ===== -->
+    <section class="section">
+        <div class="wrap">
+            <div class="label anim">Open Source</div>
+            <h2 class="heading anim">GitHub activity</h2>
+            <div class="github anim">
+                <div class="gh__card card">
+                    <img src="https://github-readme-stats.vercel.app/api?username=AshishKohad27&show_icons=true&theme=default&hide_border=true&title_color=6366f1&icon_color=6366f1&text_color=3f3f46&bg_color=fafafa&rank_icon=github" alt="GitHub Stats" loading="lazy" onerror="this.parentElement.classList.add('gh__fallback')">
+                    <div class="gh__error">
+                        <i class="fab fa-github"></i>
+                        <p>Stats loading — <a href="https://github.com/AshishKohad27" target="_blank" rel="noopener">view on GitHub</a></p>
+                    </div>
+                </div>
+                <div class="gh__card card">
+                    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshishKohad27&layout=compact&theme=default&hide_border=true&title_color=6366f1&text_color=3f3f46&bg_color=fafafa&langs_count=6" alt="Top Languages" loading="lazy" onerror="this.parentElement.classList.add('gh__fallback')">
+                    <div class="gh__error">
+                        <i class="fab fa-github"></i>
+                        <p>Languages loading — <a href="https://github.com/AshishKohad27" target="_blank" rel="noopener">view on GitHub</a></p>
+                    </div>
+                </div>
+                <div class="gh__card card">
+                    <img src="https://github-readme-streak-stats.herokuapp.com/?user=AshishKohad27&theme=transparent&hide_border=true&ring=6366f1&fire=6366f1&currStreakLabel=3f3f46&sideLabels=71717a&dates=a1a1aa&background=fafafa" alt="GitHub Streak" loading="lazy" onerror="this.parentElement.classList.add('gh__fallback')">
+                    <div class="gh__error">
+                        <i class="fab fa-github"></i>
+                        <p>Streak loading — <a href="https://github.com/AshishKohad27" target="_blank" rel="noopener">view on GitHub</a></p>
+                    </div>
+                </div>
+            </div>
+            <div class="gh__cta anim">
+                <a href="https://github.com/AshishKohad27" target="_blank" rel="noopener" class="btn btn--fill">
+                    <i class="fab fa-github"></i>
+                    View GitHub Profile
+                    <svg width="14" height="14" fill="none" viewBox="0 0 16 16"><path d="M3 8h10m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="cta-section" id="contact">
+        <div class="cta__glow"></div>
+        <div class="wrap">
+            <div class="cta__layout anim">
+                <div class="cta__left">
+                    <span class="cta__tag">Let's connect</span>
+                    <h2 class="cta__heading">Have a project in mind?<br>Let's build it together.</h2>
+                    <p class="cta__desc">I'm currently open to full stack and frontend roles at product-based companies. If you have an opportunity, a collaboration, or just want to say hi — I'd love to hear from you.</p>
+                    <a href="mailto:ashishkohad27@gmail.com" class="btn btn--fill btn--lg cta__btn">
+                        Send me an email
+                        <svg width="14" height="14" fill="none" viewBox="0 0 16 16"><path d="M3 8h10m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </a>
+                </div>
+                <div class="cta__right">
+                    <a href="mailto:ashishkohad27@gmail.com" class="cta__link">
+                        <div class="cta__icon"><i class="fas fa-envelope"></i></div>
+                        <div class="cta__detail">
+                            <small>Email</small>
+                            <span>ashishkohad27@gmail.com</span>
+                        </div>
+                        <i class="fas fa-arrow-right cta__arrow"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/ashish-kohad27" target="_blank" rel="noopener" class="cta__link">
+                        <div class="cta__icon"><i class="fab fa-linkedin-in"></i></div>
+                        <div class="cta__detail">
+                            <small>LinkedIn</small>
+                            <span>ashishkohad27</span>
+                        </div>
+                        <i class="fas fa-arrow-right cta__arrow"></i>
+                    </a>
+                    <a href="https://github.com/AshishKohad27" target="_blank" rel="noopener" class="cta__link">
+                        <div class="cta__icon"><i class="fab fa-github"></i></div>
+                        <div class="cta__detail">
+                            <small>GitHub</small>
+                            <span>ashishkohad27</span>
+                        </div>
+                        <i class="fas fa-arrow-right cta__arrow"></i>
+                    </a>
+                    <a href="https://ashishkohad27.github.io/" target="_blank" rel="noopener" class="cta__link">
+                        <div class="cta__icon"><i class="fas fa-globe"></i></div>
+                        <div class="cta__detail">
+                            <small>Portfolio</small>
+                            <span>ashishkohad27.github.io</span>
+                        </div>
+                        <i class="fas fa-arrow-right cta__arrow"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="wrap footer__inner">
+            <span class="footer__copy">Ashish Kohad</span>
+            <div class="footer__links">
+                <a href="https://github.com/AshishKohad27" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/ashish-kohad27" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+                <a href="mailto:ashishkohad27@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
